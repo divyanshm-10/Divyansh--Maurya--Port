@@ -1,0 +1,8 @@
+# Admin Security Rules
+Options -Indexes
+
+<IfModule mod_headers.c>
+  Header setifempty X-Robots-Tag "noindex, nofollow"
+  Header setifempty X-Frame-Options "DENY"
+  Header setifempty X-Content-Type-Options "nosniff"
+</IfModule>

@@ -1,0 +1,27 @@
+# IDE / PyCharm
+.idea/
+*.iml
+
+# Environment & Secrets (for PHP/MySQL integration)
+.env
+.env.*
+!.env.example
+config/secrets.php
+config/database.local.php
+backend/config/*.local.php
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs & Temporary Files
+*.log
+backend/logs/*.log
+backend/logs/ratelimit/
+*.tmp
+*.temp
+*.bak
+*.cache
+.DS_Store
+Thumbs.db
+desktop.ini

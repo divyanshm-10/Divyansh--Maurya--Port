@@ -6,27 +6,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
     content="Divyansh Maurya — Computer Science Engineering student, Web Developer & Data Enthusiast. Building clean web apps, data projects, and useful digital experiences.">
+  <link rel="canonical" href="https://divyansh-maurya-portfolio.vercel.app/">
 
   <!-- Open Graph / Social sharing -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Divyansh Maurya | Portfolio">
   <meta property="og:description"
-    content="CSE student building scalable web apps, data projects & polished interfaces. Open to internships & collaborations.">
-  <meta property="og:image" content="profile.png">
-  <meta property="og:url" content="">
+    content="CSE student building scalable web apps, data projects & polished interfaces. Open to Full Time & collaborations.">
+  <meta property="og:image" content="https://divyansh-maurya-portfolio.vercel.app/div.webp">
+  <meta property="og:image:alt" content="Divyansh Maurya — CSE student and web developer">
+  <meta property="og:url" content="https://divyansh-maurya-portfolio.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://divyansh-maurya-portfolio.vercel.app/">
   <meta name="twitter:title" content="Divyansh Maurya | Portfolio">
   <meta name="twitter:description" content="CSE student building scalable web apps and data projects.">
+  <meta name="twitter:image" content="https://divyansh-maurya-portfolio.vercel.app/div.webp">
+
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2338bdf8'/><text x='50' y='68' font-family='sans-serif' font-weight='900' font-size='52' text-anchor='middle' fill='white'>D</text></svg>">
 
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Clash+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-    <title>Divyansh Maurya | Portfolio</title>
+
+  <title>Divyansh Maurya | Portfolio</title>
 
   <!-- Link to CSS -->
   <link rel="stylesheet" href="style.css">
@@ -38,9 +43,11 @@
   </script>
 </head>
 
-<body class="loading">
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- LOADER -->
-  <div class="loader-screen" id="loader">
+  <div class="loader-screen" id="loader" aria-hidden="false">
     <div class="loader-content">
       <div class="loader-name">Divyansh Maurya</div>
       <div class="loader-bar-wrap">
@@ -49,120 +56,224 @@
       <div class="loader-sub">Loading portfolio…</div>
     </div>
   </div>
-  
+
   <div class="progress-bar" id="progressBar"></div>
   <div class="cursor-glow" id="cursorGlow"></div>
-  
+
   <!-- HEADER -->
   <header class="site-header">
     <nav aria-label="Primary navigation">
-      <a href="#home" class="logo">DM.</a>
+      <a href="#home" class="brand">
+        <span class="logo-mark" aria-hidden="true">DM</span>
+        <span class="brand-name">Divyansh Maurya</span>
+      </a>
 
       <ul id="navMenu">
         <li><a href="#about">About</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#certificates">Certificates</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#achievements">Wins</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#certificates">Certificates</a></li>
         <li><a href="#resume">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
-        <button class="nav-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+        <button class="nav-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" aria-pressed="false">
           <i class="fas fa-moon" aria-hidden="true"></i>
           <i class="fas fa-sun" aria-hidden="true"></i>
         </button>
-        <button class="nav-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+        <button class="nav-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
           <i class="fas fa-bars" aria-hidden="true"></i>
         </button>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <!-- HERO -->
-    <section class="hero" id="home" style="padding-top:130px">
+    <section class="hero" id="home">
       <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-content">
-        <div class="avail-badge"><span class="dot"></span>Open to internships &amp; opportunities</div>
+      <div class="hero-shell">
+        <div class="hero-copy">
+          <div class="avail-badge"><span class="dot" aria-hidden="true"></span>Open to Full Time opportunities</div>
+          <div class="hero-role-eyebrow">B.Tech CSE (2023–2026) · Full Stack &amp; Data Engineering</div>
 
-        <h1>
-          <span class="line1">Hi, I'm Divyansh.</span>
-          <span class="line2">I build web applications & work on data analytics & data science solutions.</span>
-        </h1>
+          <h1>
+            <span class="line1">Hi, I'm Divyansh Maurya.</span>
+            <span class="line2">Building web apps &amp; data solutions.</span>
+          </h1>
 
-        <p class="hero-sub"><span id="typing"></span><span class="typing-caret" aria-hidden="true"></span></p>
+          <p class="hero-lead">
+            Computer Science Engineering student crafting clean web applications, relational database systems,
+            and data-driven machine learning &amp; BI projects.
+          </p>
 
-        <div class="hero-btns">
-          <a href="#projects" class="btn btn-primary"><i class="fas fa-layer-group"></i>View Projects</a>
-          <a href="divyansh_12.pdf" class="btn btn-outline" target="_blank" rel="noreferrer"><i
-              class="fas fa-file-lines"></i>View Resume</a>
-          <a href="+917992159410" class="btn btn-outline"><i class="fas fa-paper-plane"></i>Contact Me</a>
+          <p class="hero-sub">
+            <span class="hero-sub-prefix" aria-hidden="true">&gt;_</span>
+            <span id="typing"></span><span class="typing-caret" aria-hidden="true"></span>
+          </p>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary"><i class="fas fa-layer-group" aria-hidden="true"></i>View Projects</a>
+            <a href="divyansh_12.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer"><i
+                class="fas fa-file-lines" aria-hidden="true"></i>View Resume</a>
+            <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane" aria-hidden="true"></i>Contact Me</a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="hero-socials-label">Connect:</span>
+            <a href="https://github.com/divyanshm-10" class="social-chip" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github" aria-hidden="true"></i>GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/divyansh--maurya/" class="social-chip" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>LinkedIn
+            </a>
+            <a href="mailto:divyanshm989@gmail.com" class="social-chip">
+              <i class="fas fa-envelope" aria-hidden="true"></i>Email
+            </a>
+          </div>
         </div>
+
+        <aside class="hero-card" aria-label="Developer overview">
+          <div class="hero-card-media">
+            <img src="div.webp" alt="Divyansh Maurya — CSE student and web developer" width="800" height="1200"
+              decoding="async" fetchpriority="high">
+            <div class="hero-card-overlay-pill">
+              <div>
+                <strong>Divyansh Maurya</strong>
+                <span>India · B.Tech CSE</span>
+              </div>
+              <span class="hero-card-overlay-badge">2026 Grad</span>
+            </div>
+          </div>
+
+          <div class="hero-card-stats">
+            <div class="hero-stat">
+              <strong>7</strong>
+              <span>Skill Domains</span>
+            </div>
+            <div class="hero-stat">
+              <strong>9</strong>
+              <span>Projects</span>
+            </div>
+            <div class="hero-stat">
+              <strong>7</strong>
+              <span>Certificates</span>
+            </div>
+          </div>
+
+          <div class="hero-card-stack" aria-label="Primary technologies">
+            <span class="stack-pill">Java</span>
+            <span class="stack-pill">Python</span>
+            <span class="stack-pill">PHP</span>
+            <span class="stack-pill">MySQL</span>
+            <span class="stack-pill">React</span>
+          </div>
+        </aside>
       </div>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="reveal">
-      <div class="section-tag"><i class="fas fa-user" aria-hidden="true"></i>Introduction</div>
-      <h2>About Me</h2>
-      <div class="divider"></div>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-user" aria-hidden="true"></i>About Me</div>
+        <h2>About Me</h2>
+        <p class="section-intro">Software developer building full-stack web applications, APIs, and data-driven engineering solutions.</p>
+      </div>
 
-      <div class="about-grid">
-        <div class="photo-wrap">
-          <div class="photo-glow" aria-hidden="true"></div>
+      <div class="about-layout">
+        <aside class="about-profile-card" aria-label="Professional profile summary">
           <div class="photo-frame">
-            <!--
-              IMPORTANT: Replace "profile.png" with your actual photo file.
-              Place the image in the same folder as this HTML file.
-              Recommended size: 400×500px or similar portrait ratio.
-            -->
-            <img src="div.png" alt="Divyansh Maurya — CSE student and web developer">
+            <img src="div.webp" alt="Divyansh Maurya portrait" width="800" height="1200"
+              loading="lazy" decoding="async">
           </div>
-          <div class="photo-badge">
-            <div class="badge-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
-            <div class="badge-text">
-              <strong>CSE Student</strong>
-              <span>B.Tech — 2026</span>
+          <div class="about-profile-meta">
+            <div>
+              <strong>Divyansh Maurya</strong>
+              <span>Software &amp; Data-Focused Developer</span>
             </div>
+            <span class="about-year-pill">B.Tech CSE</span>
           </div>
-        </div>
 
-        <div>
+          <dl class="about-facts">
+            <div class="about-fact-item">
+              <dt><i class="fas fa-briefcase" aria-hidden="true"></i>Experience</dt>
+              <dd>Full Stack Developer Intern · Indev Consultancy Pvt. Ltd.</dd>
+            </div>
+            <div class="about-fact-item">
+              <dt><i class="fas fa-graduation-cap" aria-hidden="true"></i>Education</dt>
+              <dd>B.Tech in CSE · Diploma in Computer Science</dd>
+            </div>
+            <div class="about-fact-item">
+              <dt><i class="fas fa-compass" aria-hidden="true"></i>Direction</dt>
+              <dd>Software Engineering &amp; Data-Driven Applications</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <div class="about-content">
+          <h3 class="about-lead-title">Bridging full-stack software engineering with databases, APIs, and data systems.</h3>
+
           <div class="about-text">
             <p>
-              I'm Divyansh Maurya, a Computer Science Engineering student passionate about building scalable web
-              applications, solving real-world problems through code, and creating polished digital experiences that
-              people actually enjoy using.
+              I'm <strong>Divyansh Maurya</strong>, a software developer with a <strong>Diploma in Computer Science</strong>,
+              currently pursuing a <strong>B.Tech in Computer Science and Engineering</strong>. As a
+              <strong>Full Stack Developer Intern at Indev Consultancy Pvt. Ltd.</strong>, I gained practical experience
+              working on software development, databases, APIs, and data-related tasks.
             </p>
             <p>
-              I work with Java, Python, PHP, SQL, React, and modern frontend technologies. I enjoy turning ideas into
-              working products — from data-driven projects and library systems to interactive dashboards and responsive
-              UIs.
-            </p>
-            <p>
-              Right now I'm focused on sharpening my full-stack skills, participating in hackathons, getting internship
-              experience, and building a portfolio of projects that go beyond the classroom.
+              I work with <strong>HTML, CSS, JavaScript, React, PHP, Python, Java, FastAPI, and MySQL/SQL</strong>,
+              alongside <strong>Pandas, NumPy, Power BI, and Tableau</strong> with <strong>Git and GitHub</strong>.
+              I enjoy turning practical workflows and raw datasets into reliable APIs, well-structured databases, and
+              clean user interfaces, and I'm aiming to grow in software engineering and data-driven application roles.
             </p>
           </div>
 
-          <div class="stats-grid">
-            <div class="stat-card">
-              <strong>7+</strong>
-              <span>Technologies</span>
-            </div>
-            <div class="stat-card">
-              <strong>3+</strong>
-              <span>Projects Built</span>
-            </div>
-            <div class="stat-card">
-              <strong>7</strong>
-              <span>Certifications</span>
-            </div>
+          <div class="highlights-bento">
+            <article class="highlight-box">
+              <div class="highlight-icon"><i class="fas fa-building" aria-hidden="true"></i></div>
+              <h3>Full Stack Internship</h3>
+              <p>Interned at Indev Consultancy Pvt. Ltd., working across software development, APIs, databases, and data tasks.</p>
+            </article>
+
+            <article class="highlight-box">
+              <div class="highlight-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+              <h3>CS Academic Foundation</h3>
+              <p>Diploma in Computer Science followed by B.Tech in Computer Science and Engineering.</p>
+            </article>
+
+            <article class="highlight-box">
+              <div class="highlight-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+              <h3>Software &amp; Data Focus</h3>
+              <p>Interested in scalable web apps, backend APIs, data engineering, analytics, and ML workflows.</p>
+            </article>
+          </div>
+
+          <div class="interests-strip">
+            <span class="interests-label">Focus Areas</span>
+            <span class="interest-tag">Full Stack Development</span>
+            <span class="interest-tag">API Development</span>
+            <span class="interest-tag">Database Management</span>
+            <span class="interest-tag">Data Engineering</span>
+            <span class="interest-tag">Data Analytics</span>
+            <span class="interest-tag">AI &amp; Machine Learning</span>
+          </div>
+
+          <div class="about-tech-strip" aria-label="Technologies worked with">
+            <span class="interests-label">Core Stack</span>
+            <span class="about-tech-pill">HTML / CSS / JS</span>
+            <span class="about-tech-pill">React</span>
+            <span class="about-tech-pill">PHP</span>
+            <span class="about-tech-pill">Python</span>
+            <span class="about-tech-pill">Java</span>
+            <span class="about-tech-pill">FastAPI</span>
+            <span class="about-tech-pill">MySQL / SQL</span>
+            <span class="about-tech-pill">Pandas / NumPy</span>
+            <span class="about-tech-pill">Power BI / Tableau</span>
+            <span class="about-tech-pill">Git &amp; GitHub</span>
           </div>
         </div>
       </div>
@@ -170,35 +281,48 @@
 
     <!-- EDUCATION -->
     <section id="education" class="reveal">
-      <div class="section-tag"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Education</div>
-      <h2>Academic Background</h2>
-      <p class="section-intro">My learning path combines computer science fundamentals with practical, project-based
-        development across web, data, and software engineering.</p>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Education</div>
+        <h2>Academic Background</h2>
+        <p class="section-intro">Formal computer science education spanning my Diploma foundation and B.Tech engineering degree.</p>
+      </div>
 
       <div class="edu-grid">
         <article class="edu-card">
-          <div class="edu-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
-          <h3>B.Tech — Computer Science Engineering</h3>
-          <p>Covering core programming, databases, web development, data structures, algorithms, software engineering,
-            and machine learning fundamentals through academic coursework and self-driven projects.</p>
+          <div class="edu-top">
+            <div class="edu-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+            <div class="edu-badges">
+              <span class="edu-period">2023 – 2026</span>
+              <span class="edu-score">73.57%</span>
+            </div>
+          </div>
+          <h3>B.Tech in Computer Science &amp; Engineering</h3>
+          <div class="edu-sub"><i class="fas fa-university" aria-hidden="true"></i>I.T.S Engineering College, Greater Noida</div>
+          <p>Undergraduate Computer Science &amp; Engineering curriculum covering object-oriented programming, data structures &amp; algorithms, database management systems, web engineering, and machine learning concepts.</p>
           <div class="edu-tags">
-            <span class="edu-tag">B.Tech / CSE</span>
-            <span class="edu-tag">Currently Pursuing</span>
-            <span class="edu-tag">2022 – 2026</span>
+            <span class="edu-tag">Data Structures &amp; Algorithms</span>
+            <span class="edu-tag">DBMS &amp; SQL</span>
+            <span class="edu-tag">Web Engineering</span>
+            <span class="edu-tag">ML Fundamentals</span>
           </div>
         </article>
 
         <article class="edu-card">
-          <div class="edu-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
-          <h3>Project-Based & Self Learning</h3>
-          <p>Strengthening technical depth by building real projects, completing industry certifications, practising
-            algorithms in Java, and exploring data tools like Tableau, Power BI, and Python analytics libraries.</p>
+          <div class="edu-top">
+            <div class="edu-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
+            <div class="edu-badges">
+              <span class="edu-period">2021 – 2023</span>
+              <span class="edu-score">77.31%</span>
+            </div>
+          </div>
+          <h3>Diploma in Computer Science &amp; Engineering</h3>
+          <div class="edu-sub"><i class="fas fa-university" aria-hidden="true"></i>Government Polytechnic College, Mawana Khurd</div>
+          <p>Built core technical foundations in C and structured programming logic, computer fundamentals, relational database basics, and web development prior to advancing into B.Tech.</p>
           <div class="edu-tags">
-            <span class="edu-tag">Java</span>
-            <span class="edu-tag">Python</span>
-            <span class="edu-tag">React</span>
-            <span class="edu-tag">SQL</span>
-            <span class="edu-tag">Tableau</span>
+            <span class="edu-tag">Programming Logic</span>
+            <span class="edu-tag">Computer Fundamentals</span>
+            <span class="edu-tag">Database Basics</span>
+            <span class="edu-tag">Web Foundations</span>
           </div>
         </article>
       </div>
@@ -206,366 +330,480 @@
 
     <!-- SKILLS -->
     <section id="skills" class="reveal">
-      <div class="section-tag"><i class="fas fa-bolt" aria-hidden="true"></i>Expertise</div>
-      <h2>Skills I Use to Build</h2>
-      <p class="section-intro">A focused mix of programming, frontend, databases, analytics, and product thinking — with
-        honest proficiency levels.</p>
-
-      <div class="skills-grid">
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fab fa-java" aria-hidden="true"></i></div>
-          <div>
-            <h3>Java</h3>
-            <p>OOP, logic building, DSA, problem solving</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:78%"></div>
-            </div>
-            <span class="level-label">Intermediate</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fab fa-python" aria-hidden="true"></i></div>
-          <div>
-            <h3>Python</h3>
-            <p>Data analysis, automation, ML basics</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:72%"></div>
-            </div>
-            <span class="level-label">Intermediate</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fab fa-react" aria-hidden="true"></i></div>
-          <div>
-            <h3>React</h3>
-            <p>Components, hooks, interactive UI</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:60%"></div>
-            </div>
-            <span class="level-label">Learning</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fab fa-php" aria-hidden="true"></i></div>
-          <div>
-            <h3>PHP</h3>
-            <p>Server-side logic, web applications</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:65%"></div>
-            </div>
-            <span class="level-label">Intermediate</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-          <div>
-            <h3>SQL / MySQL</h3>
-            <p>Queries, schema design, relational DBs</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:75%"></div>
-            </div>
-            <span class="level-label">Intermediate</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
-          <div>
-            <h3>Tableau / Power BI</h3>
-            <p>Dashboards, visual analytics, reports</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:68%"></div>
-            </div>
-            <span class="level-label">Intermediate</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fab fa-html5" aria-hidden="true"></i></div>
-          <div>
-            <h3>HTML / CSS / JS</h3>
-            <p>Responsive layouts, animations, UI</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:85%"></div>
-            </div>
-            <span class="level-label">Advanced</span>
-          </div>
-        </article>
-
-        <article class="skill-card">
-          <div class="skill-icon"><i class="fas fa-pen-ruler" aria-hidden="true"></i></div>
-          <div>
-            <h3>UI/UX Design</h3>
-            <p>Clean layouts, usability, Figma basics</p>
-          </div>
-          <div class="skill-level">
-            <div class="level-bar">
-              <div class="level-fill" style="--fill:58%"></div>
-            </div>
-            <span class="level-label">Learning</span>
-          </div>
-        </article>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-bolt" aria-hidden="true"></i>Technical Stack</div>
+        <h2>Skills &amp; Technologies</h2>
+        <p class="section-intro">Verified tools and technologies used across industry internship tasks, full-stack &amp; data projects, and academic coursework — without arbitrary proficiency bars.</p>
       </div>
-    </section>
 
-    <!-- CERTIFICATES -->
-    <section id="certificates" class="reveal">
-      <div class="section-tag"><i class="fas fa-certificate" aria-hidden="true"></i>Achievements</div>
-      <h2>My Certificates</h2>
-      <p class="section-intro">Certifications and course completions in programming, cloud computing, analytics, AI, and
-        data tools.</p>
+      <div class="skills-legend" aria-label="Skill context key">
+        <span class="skills-legend-item"><span class="skill-dot skill-dot--pro" aria-hidden="true"></span>Professional Internship / Production &amp; Applied Projects</span>
+        <span class="skills-legend-item"><span class="skill-dot skill-dot--acad" aria-hidden="true"></span>Academic Coursework &amp; Foundational Study</span>
+      </div>
 
-      <div class="certs-grid">
-
-        <article class="cert-card">
-          <!--
-            Replace "cert1.png" with your actual certificate image.
-            All certificate images must be in the same folder as index.html.
-          -->
-          <div class="cert-img-wrap">
-            <img src="cert1.png" alt="InnoCodeathon 2024 participation certificate">
-            <div class="cert-overlay" aria-hidden="true"></div>
-          </div>
-          <div class="cert-body">
-            <h3>InnoCodeathon 2024</h3>
-            <p>Participated in InnoCodeathon 2024 organised by the Department of Computer Science &amp; Engineering at
-              ITS Engineering College, Greater Noida.</p>
-            <div class="cert-tags"><span class="cert-tag">Hackathon</span><span class="cert-tag">Innovation</span><span
-                class="cert-tag">Teamwork</span></div>
-            <div class="cert-footer">
-              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>May 2024</span>
-              <a href="cert1.png" target="_blank" rel="noreferrer" class="btn btn-primary"
-                style="min-height:40px;padding:0 16px;font-size:13px"><i class="fas fa-eye"
-                  aria-hidden="true"></i>View</a>
+      <div class="skills-cat-grid">
+        <article class="skill-cat-card">
+          <div class="skill-cat-head">
+            <div class="skill-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+            <div>
+              <h3>Programming Languages</h3>
+              <span class="skill-cat-scope">Internship · Projects · Academics</span>
             </div>
+          </div>
+          <p class="skill-cat-desc">Core languages applied across backend services, scripting, full-stack apps, OOP, and DSA coursework.</p>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--pro">Python</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill skill-pill--pro">JavaScript</span>
+            <span class="skill-pill skill-pill--pro">PHP</span>
+            <span class="skill-pill">C</span>
           </div>
         </article>
 
-        <article class="cert-card">
-          <div class="cert-img-wrap">
-            <img src="Power bi.png" alt="Power BI for Beginners certificate">
-            <div class="cert-overlay" aria-hidden="true"></div>
-          </div>
-          <div class="cert-body">
-            <h3>Power BI for Beginners</h3>
-            <p>Microsoft &amp; Simplilearn SkillUp certification focused on Power BI dashboards, analytics, and
-              reporting.</p>
-            <div class="cert-tags"><span class="cert-tag">Power BI</span><span class="cert-tag">Analytics</span><span
-                class="cert-tag">Microsoft</span></div>
-            <div class="cert-footer">
-              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>October 2025</span>
-              <a href="Power bi.png" target="_blank" rel="noreferrer" class="btn btn-primary"
-                style="min-height:40px;padding:0 16px;font-size:13px"><i class="fas fa-eye"
-                  aria-hidden="true"></i>View</a>
+        <article class="skill-cat-card">
+          <div class="skill-cat-head">
+            <div class="skill-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
+            <div>
+              <h3>Frontend Development</h3>
+              <span class="skill-cat-scope">Professional &amp; Project Use</span>
             </div>
+          </div>
+          <p class="skill-cat-desc">Component-driven and responsive user interfaces built with semantic HTML, modern CSS, React, and TypeScript.</p>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--pro">HTML5</span>
+            <span class="skill-pill skill-pill--pro">CSS3</span>
+            <span class="skill-pill skill-pill--pro">JavaScript</span>
+            <span class="skill-pill skill-pill--pro">React.js</span>
+            <span class="skill-pill skill-pill--pro">TypeScript</span>
+            <span class="skill-pill skill-pill--pro">Responsive Design</span>
           </div>
         </article>
 
-        <article class="cert-card">
-          <div class="cert-img-wrap">
-            <img src="Python for beginner.png" alt="Python for Beginners certificate">
-            <div class="cert-overlay" aria-hidden="true"></div>
-          </div>
-          <div class="cert-body">
-            <h3>Python for Beginners</h3>
-            <p>Beginner-friendly Python programming certification covering logic building, syntax, and problem solving
-              fundamentals.</p>
-            <div class="cert-tags"><span class="cert-tag">Python</span><span class="cert-tag">Programming</span><span
-                class="cert-tag">Development</span></div>
-            <div class="cert-footer">
-              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>December 2025</span>
-              <a href="Python for beginner.png" target="_blank" rel="noreferrer" class="btn btn-primary"
-                style="min-height:40px;padding:0 16px;font-size:13px"><i class="fas fa-eye"
-                  aria-hidden="true"></i>View</a>
+        <article class="skill-cat-card">
+          <div class="skill-cat-head">
+            <div class="skill-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
+            <div>
+              <h3>Backend Development</h3>
+              <span class="skill-cat-scope">Professional &amp; Project Use</span>
             </div>
+          </div>
+          <p class="skill-cat-desc">RESTful API design, server-side application workflows, authentication handling, and service integrations.</p>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--pro">Core PHP</span>
+            <span class="skill-pill skill-pill--pro">FastAPI</span>
+            <span class="skill-pill skill-pill--pro">Django</span>
+            <span class="skill-pill skill-pill--pro">REST APIs</span>
+            <span class="skill-pill skill-pill--pro">Backend Development</span>
           </div>
         </article>
 
-        <article class="cert-card">
-          <div class="cert-img-wrap">
-            <img src="cloud computing.png" alt="Introduction to Cloud Computing certificate">
-            <div class="cert-overlay" aria-hidden="true"></div>
-          </div>
-          <div class="cert-body">
-            <h3>Introduction to Cloud Computing</h3>
-            <p>Certification covering cloud concepts, virtualisation, deployment models, and cloud service
-              architectures.</p>
-            <div class="cert-tags"><span class="cert-tag">Cloud</span><span class="cert-tag">Infrastructure</span><span
-                class="cert-tag">Tech</span></div>
-            <div class="cert-footer">
-              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>October 2025</span>
-              <a href="cloud computing.png" target="_blank" rel="noreferrer" class="btn btn-primary"
-                style="min-height:40px;padding:0 16px;font-size:13px"><i class="fas fa-eye"
-                  aria-hidden="true"></i>View</a>
+        <article class="skill-cat-card">
+          <div class="skill-cat-head">
+            <div class="skill-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+            <div>
+              <h3>Database Technologies</h3>
+              <span class="skill-cat-scope">Professional &amp; Project Use</span>
             </div>
+          </div>
+          <p class="skill-cat-desc">Relational schema modeling, SQL querying, ORM integration, and versioned database migrations.</p>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--pro">MySQL</span>
+            <span class="skill-pill skill-pill--pro">PostgreSQL</span>
+            <span class="skill-pill skill-pill--pro">SQL</span>
+            <span class="skill-pill skill-pill--pro">Database Design</span>
+            <span class="skill-pill skill-pill--pro">SQLAlchemy</span>
+            <span class="skill-pill skill-pill--pro">Alembic</span>
           </div>
         </article>
 
-        <article class="cert-card">
-          <div class="cert-img-wrap">
-            <img src="Data anlystic.png" alt="Introduction to Data Analytics certificate">
-            <div class="cert-overlay" aria-hidden="true"></div>
-          </div>
-          <div class="cert-body">
-            <h3>Introduction to Data Analytics</h3>
-            <p>Learned data analytics fundamentals, insights generation, dashboards, and data-driven decision making.
-            </p>
-            <div class="cert-tags"><span class="cert-tag">Data</span><span class="cert-tag">Analytics</span><span
-                class="cert-tag">Visualization</span></div>
-            <div class="cert-footer">
-              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>December 2025</span>
-              <a href="Data anlystic.png" target="_blank" rel="noreferrer" class="btn btn-primary"
-                style="min-height:40px;padding:0 16px;font-size:13px"><i class="fas fa-eye"
-                  aria-hidden="true"></i>View</a>
+        <article class="skill-cat-card">
+          <div class="skill-cat-head">
+            <div class="skill-icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
+            <div>
+              <h3>Data Analytics &amp; BI</h3>
+              <span class="skill-cat-scope">Projects &amp; Certifications</span>
             </div>
+          </div>
+          <p class="skill-cat-desc">Data cleaning, exploratory data analysis, statistical visualization, and multi-view BI dashboards.</p>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--pro">Pandas</span>
+            <span class="skill-pill skill-pill--pro">NumPy</span>
+            <span class="skill-pill skill-pill--pro">Matplotlib</span>
+            <span class="skill-pill skill-pill--pro">Seaborn</span>
+            <span class="skill-pill skill-pill--pro">Tableau</span>
+            <span class="skill-pill">Power BI</span>
+            <span class="skill-pill skill-pill--pro">Exploratory Data Analysis</span>
           </div>
         </article>
 
-        <article class="cert-card">
-          <div class="cert-img-wrap">
-            <img src="Genrative ai.png" alt="Introduction to Generative AI certificate">
-            <div class="cert-overlay" aria-hidden="true"></div>
-          </div>
-          <div class="cert-body">
-            <h3>Introduction to Generative AI</h3>
-            <p>Google Cloud &amp; Simplilearn certification introducing Generative AI concepts, LLMs, and AI-powered
-              tools.</p>
-            <div class="cert-tags"><span class="cert-tag">AI</span><span class="cert-tag">LLM</span><span
-                class="cert-tag">Google Cloud</span></div>
-            <div class="cert-footer">
-              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>December 2025</span>
-              <a href="Genrative ai.png" target="_blank" rel="noreferrer" class="btn btn-primary"
-                style="min-height:40px;padding:0 16px;font-size:13px"><i class="fas fa-eye"
-                  aria-hidden="true"></i>View</a>
+        <article class="skill-cat-card">
+          <div class="skill-cat-head">
+            <div class="skill-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+            <div>
+              <h3>AI &amp; Machine Learning</h3>
+              <span class="skill-cat-scope">ML Projects &amp; Courses</span>
             </div>
+          </div>
+          <p class="skill-cat-desc">Supervised classification modeling, feature preprocessing, model evaluation, and foundational Generative AI study.</p>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--pro">Scikit-learn</span>
+            <span class="skill-pill skill-pill--pro">Classification Algorithms</span>
+            <span class="skill-pill skill-pill--pro">Random Forest</span>
+            <span class="skill-pill">Machine Learning Fundamentals</span>
+            <span class="skill-pill">Generative AI Basics</span>
           </div>
         </article>
 
-        <article class="cert-card">
-          <div class="cert-img-wrap">
-            <img src="dsa with java.png" alt="Data Structures and Algorithms using Java certificate">
-            <div class="cert-overlay" aria-hidden="true"></div>
-          </div>
-          <div class="cert-body">
-            <h3>Data Structures &amp; Algorithms — Java</h3>
-            <p>Infosys Springboard certification covering Java-based problem solving, DSA concepts, and algorithmic
-              thinking.</p>
-            <div class="cert-tags"><span class="cert-tag">Java</span><span class="cert-tag">DSA</span><span
-                class="cert-tag">Infosys</span></div>
-            <div class="cert-footer">
-              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>December 2024</span>
-              <a href="dsa with java.png" target="_blank" rel="noreferrer" class="btn btn-primary"
-                style="min-height:40px;padding:0 16px;font-size:13px"><i class="fas fa-eye"
-                  aria-hidden="true"></i>View</a>
+        <article class="skill-cat-card">
+          <div class="skill-cat-head">
+            <div class="skill-icon"><i class="fas fa-wrench" aria-hidden="true"></i></div>
+            <div>
+              <h3>Development Tools</h3>
+              <span class="skill-cat-scope">Daily Engineering Workflow</span>
             </div>
           </div>
+          <p class="skill-cat-desc">Version control, IDE debugging, notebook experimentation, and interface design fundamentals.</p>
+          <div class="skill-pills">
+            <span class="skill-pill skill-pill--pro">Git</span>
+            <span class="skill-pill skill-pill--pro">GitHub</span>
+            <span class="skill-pill skill-pill--pro">PyCharm</span>
+            <span class="skill-pill skill-pill--pro">VS Code</span>
+            <span class="skill-pill skill-pill--pro">Jupyter Notebook</span>
+            <span class="skill-pill">Figma Basics</span>
+          </div>
         </article>
-
       </div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects" class="reveal">
-      <div class="section-tag"><i class="fas fa-layer-group" aria-hidden="true"></i>My Work</div>
-      <h2>Featured Projects</h2>
-      <p class="section-intro">Projects built to solve real problems, practice real skills, and ship real output.</p>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-layer-group" aria-hidden="true"></i>My Work</div>
+        <h2>Engineering Projects &amp; Case Studies</h2>
+        <p class="section-intro">Selected projects across full-stack web engineering, API &amp; database systems, machine learning, and Tableau/Python data analytics.</p>
+      </div>
+
+      <div class="projects-toolbar">
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects (9)</button>
+          <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full Stack Development</button>
+          <button class="filter-btn" type="button" data-filter="frontend" aria-pressed="false">Frontend Development</button>
+          <button class="filter-btn" type="button" data-filter="backend" aria-pressed="false">Backend Development</button>
+          <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data Analytics</button>
+          <button class="filter-btn" type="button" data-filter="ml" aria-pressed="false">Machine Learning</button>
+        </div>
+        <div class="projects-filter-meta" id="projectsFilterMeta" aria-live="polite">Showing 9 of 9 projects</div>
+      </div>
 
       <div class="projects-grid">
 
-        <article class="proj-card">
-          <!--
-            Add a screenshot of your project here.
-            Name it career-screenshot.png and place in same folder as index.html.
-            If no screenshot yet, the placeholder below shows automatically.
-          -->
-          <div class="proj-screenshot-placeholder">
-            <i class="fas fa-route" aria-hidden="true"></i>
-            <span>Career Path Prediction</span>
+        <article class="proj-card" data-categories="fullstack frontend backend">
+          <div class="proj-thumb proj-placeholder">
+            <span class="proj-placeholder-badge">Screenshot Placeholder</span>
+            <div class="proj-placeholder-inner">
+              <i class="fas fa-book-journal-whills" aria-hidden="true"></i>
+              <strong>Wodhara Publications</strong>
+              <span>React.js · TypeScript · Vite · FastAPI · PostgreSQL</span>
+            </div>
           </div>
           <div class="proj-body">
-            <div class="proj-icon"><i class="fas fa-route" aria-hidden="true"></i></div>
-            <h3>Career Path Prediction</h3>
-            <p>Machine learning project that analyses academic performance, skills, and interests to suggest suitable
-              career paths for students. Built with Python and trained on structured academic data.</p>
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Full Stack Development</span>
+            </div>
+            <h3>Wodhara Publications</h3>
+            <p>An academic journal publishing and research discovery platform pairing a TypeScript React frontend with a FastAPI and PostgreSQL backend.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Typed React.js + Vite client architecture</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Python FastAPI REST service layer</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>PostgreSQL via SQLAlchemy &amp; Alembic migrations</span></li>
+            </ul>
             <div class="proj-tags">
-              <span class="proj-tag">Python</span>
-              <span class="proj-tag">Machine Learning</span>
-              <span class="proj-tag">Pandas</span>
-              <span class="proj-tag">Scikit-learn</span>
+              <span class="proj-tag">React.js</span>
+              <span class="proj-tag">TypeScript</span>
+              <span class="proj-tag">Vite</span>
+              <span class="proj-tag">FastAPI</span>
+              <span class="proj-tag">PostgreSQL</span>
+              <span class="proj-tag">SQLAlchemy</span>
+              <span class="proj-tag">Alembic</span>
             </div>
             <div class="proj-actions">
-              <button class="btn btn-outline proj-detail-btn" type="button" data-project="career" style="flex:1"><i
-                  class="fas fa-circle-info"></i>Details</button>
-              <a href="https://github.com/divyanshm-10" class="btn btn-primary" target="_blank" rel="noreferrer"
-                style="flex:1"><i class="fab fa-github"></i>GitHub</a>
+              <button class="btn btn-primary btn-sm proj-detail-btn" type="button" data-project="wodhara"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <span class="proj-status-chip"><i class="fas fa-lock" aria-hidden="true"></i>Repo Private / Pending</span>
             </div>
           </div>
         </article>
 
-        <article class="proj-card">
-          <div class="proj-screenshot-placeholder">
-            <i class="fas fa-book-open-reader" aria-hidden="true"></i>
-            <span>Digital Library System</span>
+        <article class="proj-card" data-categories="fullstack backend">
+          <div class="proj-thumb proj-placeholder">
+            <span class="proj-placeholder-badge">Screenshot Placeholder</span>
+            <div class="proj-placeholder-inner">
+              <i class="fas fa-headset" aria-hidden="true"></i>
+              <strong>Jhpiego Telecommunication</strong>
+              <span>Python · FastAPI · SQL · JavaScript</span>
+            </div>
           </div>
           <div class="proj-body">
-            <div class="proj-icon"><i class="fas fa-book-open-reader" aria-hidden="true"></i></div>
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Full Stack / Software Dev</span>
+            </div>
+            <h3>Jhpiego Telecommunication Project</h3>
+            <p>Telecommunication software application involving agent terminals, call logs, dispositions, record filters, and SQL database workflows.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Agent terminal &amp; call log handling workflows</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Call dispositions &amp; multi-criteria filtering</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>FastAPI integration &amp; SQL database operations</span></li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">FastAPI</span>
+              <span class="proj-tag">SQL</span>
+              <span class="proj-tag">JavaScript</span>
+              <span class="proj-tag">API Integration</span>
+            </div>
+            <div class="proj-actions">
+              <button class="btn btn-primary btn-sm proj-detail-btn" type="button" data-project="jhpiego"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <span class="proj-status-chip"><i class="fas fa-lock" aria-hidden="true"></i>Private Project</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card" data-categories="fullstack frontend backend">
+          <div class="proj-thumb proj-placeholder">
+            <span class="proj-placeholder-badge">Screenshot Placeholder</span>
+            <div class="proj-placeholder-inner">
+              <i class="fas fa-leaf" aria-hidden="true"></i>
+              <strong>Verdora Zen</strong>
+              <span>React · Django · PostgreSQL</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Full Stack Web Dev</span>
+            </div>
+            <h3>Verdora Zen</h3>
+            <p>Modern full-stack web application featuring structured menu browsing, categories, offers, about, and contact pages backed by Django and PostgreSQL.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Menu, categories, and offers page structure</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>About &amp; customer contact workflows</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>React UI backed by Django &amp; PostgreSQL</span></li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">React</span>
+              <span class="proj-tag">Django</span>
+              <span class="proj-tag">PostgreSQL</span>
+            </div>
+            <div class="proj-actions">
+              <button class="btn btn-primary btn-sm proj-detail-btn" type="button" data-project="verdora"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <span class="proj-status-chip"><i class="fas fa-clock" aria-hidden="true"></i>Repo Link Pending</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card" data-categories="ml fullstack backend">
+          <div class="proj-thumb proj-placeholder">
+            <span class="proj-placeholder-badge">Screenshot Placeholder</span>
+            <div class="proj-placeholder-inner">
+              <i class="fas fa-route" aria-hidden="true"></i>
+              <strong>Career Path Recommendation</strong>
+              <span>Python · Scikit-learn · Flask · MySQL</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Machine Learning</span>
+            </div>
+            <h3>Career Path Recommendation System</h3>
+            <p>ML-powered web platform predicting career paths with confidence scores, top-3 options, skill gaps, roadmaps, and PDF resume skill extraction.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>RandomForestClassifier career prediction API</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>PDF resume parser &amp; skill scoring (PyPDF2)</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Flask auth, MySQL history &amp; roadmap views</span></li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">Scikit-learn</span>
+              <span class="proj-tag">Flask</span>
+              <span class="proj-tag">MySQL</span>
+              <span class="proj-tag">Pandas</span>
+              <span class="proj-tag">NumPy</span>
+            </div>
+            <div class="proj-actions">
+              <button class="btn btn-outline btn-sm proj-detail-btn" type="button" data-project="career"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <a href="https://github.com/divyanshm-10/Career-Path-Recommendation-System-using-ML-Algorithms"
+                class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"
+                  aria-hidden="true"></i>GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card" data-categories="fullstack backend frontend">
+          <div class="proj-thumb proj-placeholder">
+            <span class="proj-placeholder-badge">Screenshot Placeholder</span>
+            <div class="proj-placeholder-inner">
+              <i class="fas fa-book-open-reader" aria-hidden="true"></i>
+              <strong>Digital Library System</strong>
+              <span>PHP · MySQL · HTML5 · CSS3 · JS</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Full Stack Development</span>
+            </div>
             <h3>Digital Library System</h3>
-            <p>Full web-based library management system with book cataloguing, user management, issue and return
-              tracking, and admin dashboard — built on PHP and MySQL.</p>
+            <p>Web-based library management system handling digital book cataloguing, user accounts, issue/return tracking, booking, and billing on PHP and MySQL.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Book cataloguing, booking &amp; billing flows</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Issue &amp; return tracking with date checks</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Normalized MySQL schema &amp; admin controls</span></li>
+            </ul>
             <div class="proj-tags">
               <span class="proj-tag">PHP</span>
               <span class="proj-tag">MySQL</span>
-              <span class="proj-tag">HTML/CSS</span>
-              <span class="proj-tag">Web App</span>
+              <span class="proj-tag">HTML5</span>
+              <span class="proj-tag">CSS3</span>
+              <span class="proj-tag">JavaScript</span>
             </div>
             <div class="proj-actions">
-              <button class="btn btn-outline proj-detail-btn" type="button" data-project="library" style="flex:1"><i
-                  class="fas fa-circle-info"></i>Details</button>
-              <a href="https://github.com/divyanshm-10" class="btn btn-primary" target="_blank" rel="noreferrer"
-                style="flex:1"><i class="fab fa-github"></i>GitHub</a>
+              <button class="btn btn-primary btn-sm proj-detail-btn" type="button" data-project="library"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <span class="proj-status-chip"><i class="fas fa-folder-open" aria-hidden="true"></i>Repo Link Pending</span>
             </div>
           </div>
         </article>
 
-        <article class="proj-card">
-          <div class="proj-screenshot-placeholder">
-            <i class="fas fa-chart-line" aria-hidden="true"></i>
-            <span>EDA — Titanic Dataset</span>
+        <article class="proj-card" data-categories="data">
+          <div class="proj-thumb">
+            <img src="proj-titanic-dashboard.webp" alt="Titanic Survival Dashboard screenshot in Tableau" width="1200"
+              height="675" loading="lazy" decoding="async">
+            <span class="proj-thumb-badge">Real Screenshot</span>
           </div>
           <div class="proj-body">
-            <div class="proj-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
-            <h3>EDA — Titanic Dataset</h3>
-            <p>Exploratory data analysis project using the Titanic dataset to uncover survival trends, handle missing
-              values, and visualise feature relationships using Python analytics libraries.</p>
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Data Analytics</span>
+            </div>
+            <h3>Titanic Dataset Analysis</h3>
+            <p>Exploratory data analysis and Tableau Survival Dashboard examining 891 passenger records across class, gender, cabin status, and embarkation ports.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Missing data cleaning &amp; Python EDA</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Survival rates by gender, PClass &amp; cabin</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Interactive Tableau map &amp; fare breakdown</span></li>
+            </ul>
             <div class="proj-tags">
               <span class="proj-tag">Python</span>
               <span class="proj-tag">Pandas</span>
               <span class="proj-tag">Matplotlib</span>
-              <span class="proj-tag">EDA</span>
+              <span class="proj-tag">Seaborn</span>
+              <span class="proj-tag">Tableau</span>
             </div>
             <div class="proj-actions">
-              <button class="btn btn-outline proj-detail-btn" type="button" data-project="titanic" style="flex:1"><i
-                  class="fas fa-circle-info"></i>Details</button>
-              <a href="https://github.com/divyanshm-10" class="btn btn-primary" target="_blank" rel="noreferrer"
-                style="flex:1"><i class="fab fa-github"></i>GitHub</a>
+              <button class="btn btn-outline btn-sm proj-detail-btn" type="button" data-project="titanic"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <a href="https://github.com/divyanshm-10/Tableau-Dashboard-Design-repository-"
+                class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"
+                  aria-hidden="true"></i>GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card" data-categories="data">
+          <div class="proj-thumb">
+            <img src="proj-diabetes-1.webp" alt="Diabetes Analysis Overview Dashboard in Tableau" width="1200"
+              height="675" loading="lazy" decoding="async">
+            <span class="proj-thumb-badge">Real Screenshot · 3 Views</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Data Analytics</span>
+            </div>
+            <h3>Diabetes Tableau Dashboard</h3>
+            <p>Multi-view Tableau dashboard analyzing 768 patient records across glucose levels, BMI risk tiers, blood pressure, insulin bins, and age groups.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Overview KPIs: 768 patients, 121.7 glucose</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Risk factors: Glucose, BMI &amp; BP distributions</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Age group trends (&lt;30, 30–50, &gt;50)</span></li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">Tableau</span>
+              <span class="proj-tag">Data Analytics</span>
+              <span class="proj-tag">KPI Storytelling</span>
+              <span class="proj-tag">Data Cleaning</span>
+            </div>
+            <div class="proj-actions">
+              <button class="btn btn-outline btn-sm proj-detail-btn" type="button" data-project="diabetes"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <a href="https://github.com/divyanshm-10/Tableau-Dashboard-Design-repository-"
+                class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"
+                  aria-hidden="true"></i>GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card" data-categories="data">
+          <div class="proj-thumb">
+            <img src="proj-ev-dashboard.webp" alt="Electric Vehicles Dashboard screenshot in Tableau" width="1200"
+              height="571" loading="lazy" decoding="async">
+            <span class="proj-thumb-badge">Real Screenshot</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Data Analytics</span>
+            </div>
+            <h3>EV Dataset Analysis</h3>
+            <p>Interactive Electric Vehicles Tableau dashboard exploring 150,446 registered BEV &amp; PHEV vehicles, electric range KPIs, and top makers.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>BEV (77.62%) vs PHEV (22.38%) split &amp; range</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Model-year registration timeline &amp; state map</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Top 10 manufacturers &amp; CAFV eligibility</span></li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">Tableau</span>
+              <span class="proj-tag">Data Analytics</span>
+              <span class="proj-tag">Geospatial Map</span>
+              <span class="proj-tag">Trend Analysis</span>
+            </div>
+            <div class="proj-actions">
+              <button class="btn btn-outline btn-sm proj-detail-btn" type="button" data-project="ev"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <a href="https://github.com/divyanshm-10/Tableau-Dashboard-Design-repository-"
+                class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"
+                  aria-hidden="true"></i>GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj-card" data-categories="data">
+          <div class="proj-thumb">
+            <img src="proj-students-dashboard.webp" alt="Students Performance Tableau Dashboard screenshot" width="1200"
+              height="675" loading="lazy" decoding="async">
+            <span class="proj-thumb-badge">Real Screenshot</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta-row">
+              <span class="proj-cat-badge">Data Analytics</span>
+            </div>
+            <h3>Student Performance Analysis</h3>
+            <p>Academic performance analytics combining Python EDA and a Tableau workbook to evaluate study prep, parental education, and subject scores.</p>
+            <ul class="proj-features">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Math, Reading &amp; Writing score tracker</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Test preparation &amp; parental education impact</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Performance tier &amp; correlation charts</span></li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">Pandas</span>
+              <span class="proj-tag">Seaborn</span>
+              <span class="proj-tag">Tableau</span>
+            </div>
+            <div class="proj-actions">
+              <button class="btn btn-outline btn-sm proj-detail-btn" type="button" data-project="students"><i
+                  class="fas fa-circle-info" aria-hidden="true"></i>View Details</button>
+              <a href="https://github.com/divyanshm-10/-Student-Performance-Analysis"
+                class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"
+                  aria-hidden="true"></i>GitHub</a>
             </div>
           </div>
         </article>
@@ -573,60 +811,458 @@
       </div>
     </section>
 
-    <!-- JOURNEY -->
+    <!-- GITHUB PROFILE & ACTIVITY -->
+    <section id="github" class="reveal">
+      <div class="section-head">
+        <div class="section-tag"><i class="fab fa-github" aria-hidden="true"></i>Open Source &amp; Code</div>
+        <h2>GitHub Profile &amp; Activity</h2>
+        <p class="section-intro">Public repositories, language distribution, and 12-month contribution history for <strong>@divyanshm-10</strong> synced cleanly via GitHub's public REST API.</p>
+      </div>
+
+      <div class="gh-dashboard">
+        <!-- Profile & Verified Metrics Header -->
+        <div class="gh-profile-card">
+          <div class="gh-profile-identity">
+            <div class="gh-avatar-wrap">
+              <img id="ghAvatar" src="https://avatars.githubusercontent.com/u/250689527?v=4"
+                alt="Divyansh Maurya GitHub profile avatar" width="68" height="68" loading="lazy" decoding="async">
+            </div>
+            <div class="gh-profile-text">
+              <div class="gh-name-row">
+                <h3 id="ghProfileName">Divyansh Maurya</h3>
+                <a href="https://github.com/divyanshm-10" id="ghProfileHandle" class="gh-handle-link" target="_blank"
+                  rel="noopener noreferrer">@divyanshm-10</a>
+              </div>
+              <p id="ghProfileBio" class="gh-bio">Focused on full-stack web engineering, Java &amp; Python backend workflows, and Tableau data dashboards.</p>
+              <div class="gh-meta-strip">
+                <span class="gh-meta-item" id="ghProfileLocation"><i class="fas fa-location-dot" aria-hidden="true"></i>Greater Noida, UP</span>
+                <span class="gh-status-pill" id="ghSyncStatus" role="status" aria-live="polite"><i class="fas fa-circle-check" aria-hidden="true"></i>Ready to sync live data</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gh-stats-panel">
+            <div class="gh-stats-grid" aria-label="GitHub profile statistics">
+              <div class="gh-stat-box">
+                <strong id="ghStatRepos">13</strong>
+                <span>Public Repos</span>
+              </div>
+              <div class="gh-stat-box">
+                <strong id="ghStatFollowers">2</strong>
+                <span>Followers</span>
+              </div>
+              <div class="gh-stat-box">
+                <strong id="ghStatFollowing">0</strong>
+                <span>Following</span>
+              </div>
+              <div class="gh-stat-box">
+                <strong id="ghStatContribs">68</strong>
+                <span>Year Contribs</span>
+              </div>
+            </div>
+            <div class="gh-profile-actions">
+              <a href="https://github.com/divyanshm-10" id="ghProfileCta" class="btn btn-primary btn-sm" target="_blank"
+                rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>Visit GitHub Profile</a>
+              <button type="button" id="ghRefreshBtn" class="btn btn-outline btn-sm" aria-label="Refresh GitHub data">
+                <i class="fas fa-arrows-rotate" aria-hidden="true"></i>Sync Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Error / Rate Limit Fallback Banner -->
+        <div class="gh-alert-banner" id="ghAlertBanner" role="status" hidden>
+          <i class="fas fa-circle-info" aria-hidden="true"></i>
+          <span id="ghAlertText">Showing verified public snapshot while GitHub API is temporarily unavailable.</span>
+          <a href="https://github.com/divyanshm-10" target="_blank" rel="noopener noreferrer">Open on GitHub</a>
+        </div>
+
+        <!-- Insights: Languages + 12-Month Contribution Graph -->
+        <div class="gh-insights-grid">
+          <article class="gh-panel gh-lang-panel" aria-label="Repository programming languages">
+            <div class="gh-panel-head">
+              <div>
+                <h3>Repository Languages</h3>
+                <p class="gh-panel-sub" id="ghLangSub">Detected primary languages across public repositories</p>
+              </div>
+              <span class="gh-panel-badge" id="ghLangCountBadge">Public Scope</span>
+            </div>
+            <div class="gh-lang-bar" id="ghLangBar" aria-hidden="true"></div>
+            <ul class="gh-lang-list" id="ghLangList"></ul>
+          </article>
+
+          <article class="gh-panel gh-contrib-panel" aria-label="Public GitHub contribution graph">
+            <div class="gh-panel-head">
+              <div>
+                <h3>Public Contribution Activity</h3>
+                <p class="gh-panel-sub" id="ghContribSummary">68 public contributions recorded over the last 12 months</p>
+              </div>
+              <div class="gh-legend" aria-hidden="true">
+                <span>Less</span>
+                <span class="gh-legend-cell" data-level="0"></span>
+                <span class="gh-legend-cell" data-level="1"></span>
+                <span class="gh-legend-cell" data-level="2"></span>
+                <span class="gh-legend-cell" data-level="3"></span>
+                <span class="gh-legend-cell" data-level="4"></span>
+                <span>More</span>
+              </div>
+            </div>
+
+            <figure class="gh-heatmap-figure" id="ghContribFigure" role="img"
+              aria-label="GitHub public contribution calendar heatmap for divyanshm-10">
+              <div class="gh-heatmap-scroll">
+                <div class="gh-heatmap-months" id="ghHeatmapMonths" aria-hidden="true"></div>
+                <div class="gh-heatmap-body">
+                  <div class="gh-heatmap-days" aria-hidden="true">
+                    <span>Mon</span><span>Wed</span><span>Fri</span>
+                  </div>
+                  <div class="gh-heatmap-grid" id="ghContribGrid"></div>
+                </div>
+              </div>
+              <figcaption class="gh-contrib-caption" id="ghContribCaption">
+                Public GitHub commits and repository creations only (private repositories are excluded).
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+
+        <!-- Repositories Showcase -->
+        <div class="gh-repos-header">
+          <div class="gh-repo-filters" role="group" aria-label="Filter GitHub repositories">
+            <button type="button" class="gh-filter-btn active" data-gh-filter="priority" aria-pressed="true">Featured Showcase</button>
+            <button type="button" class="gh-filter-btn" data-gh-filter="recent" aria-pressed="false">Recently Updated</button>
+            <button type="button" class="gh-filter-btn" data-gh-filter="all" aria-pressed="false">All Public</button>
+          </div>
+          <span class="gh-repo-count" id="ghRepoMeta" aria-live="polite">Loading repositories…</span>
+        </div>
+
+        <div class="gh-repos-grid" id="ghRepoGrid" aria-live="polite"></div>
+
+        <div class="gh-empty-state" id="ghEmptyState" hidden>
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <p id="ghEmptyText">No public repositories matched the selected filter.</p>
+          <a href="https://github.com/divyanshm-10?tab=repositories" class="btn btn-outline btn-sm" target="_blank"
+            rel="noopener noreferrer">Browse Repositories on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="reveal">
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-certificate" aria-hidden="true"></i>Credentials</div>
+        <h2>Certifications &amp; Training</h2>
+        <p class="section-intro">Verified certifications and hackathon credentials with exact completion dates, printed certificate codes, and portal links where issued. Select Preview to inspect full credentials.</p>
+      </div>
+
+      <div class="certs-grid">
+
+        <article class="cert-card" data-code="10th Position · Team Crazy Engineers">
+          <div class="cert-img-wrap">
+            <img src="cert-innocodeathon.webp" alt="InnoCodeathon 2024 participation certificate" width="1535"
+              height="1024" loading="lazy" decoding="async">
+            <div class="cert-overlay" aria-hidden="true"></div>
+            <span class="cert-issuer-badge">ITS Engineering College · Dept. of CSE</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-meta-row"><span class="cert-code"><i class="fas fa-medal" aria-hidden="true"></i>10th Position · Crazy Engineers</span></div>
+            <h3>InnoCodeathon 2024</h3>
+            <p>Secured 10th position among 376 teams with Team Crazy Engineers during the 24-hour InnoCodeathon 2024
+              organized by the Department of CSE at ITS Engineering College, Greater Noida.</p>
+            <div class="cert-tags"><span class="cert-tag">10th / 376 Teams</span><span class="cert-tag">Hackathon</span><span
+                class="cert-tag">Teamwork</span></div>
+            <div class="cert-footer">
+              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>10–11 May 2024</span>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm cert-preview-btn"><i class="fas fa-expand" aria-hidden="true"></i>Preview</button>
+                <a href="cert-innocodeathon.webp" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Open</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card" data-code="Certificate Code: 9084450">
+          <div class="cert-img-wrap">
+            <img src="cert-power-bi.webp" alt="Power BI for Beginners certificate" width="1048" height="748"
+              loading="lazy" decoding="async">
+            <div class="cert-overlay" aria-hidden="true"></div>
+            <span class="cert-issuer-badge">Microsoft · Simplilearn SkillUp</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-meta-row"><span class="cert-code"><i class="fas fa-fingerprint" aria-hidden="true"></i>Code: 9084450</span></div>
+            <h3>Power BI for Beginners</h3>
+            <p>Completed the Microsoft &amp; Simplilearn SkillUp Power BI for Beginners certification covering interactive
+              dashboards, BI visuals, and reporting workflows.</p>
+            <div class="cert-tags"><span class="cert-tag">Power BI</span><span class="cert-tag">BI Dashboards</span><span
+                class="cert-tag">Microsoft</span></div>
+            <div class="cert-footer">
+              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>2 Oct 2025</span>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm cert-preview-btn"><i class="fas fa-expand" aria-hidden="true"></i>Preview</button>
+                <a href="cert-power-bi.webp" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Open</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card" data-code="Certificate Code: 9581540">
+          <div class="cert-img-wrap">
+            <img src="cert-python.webp" alt="Python for Beginners certificate" width="1383" height="978"
+              loading="lazy" decoding="async">
+            <div class="cert-overlay" aria-hidden="true"></div>
+            <span class="cert-issuer-badge">Simplilearn SkillUp</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-meta-row"><span class="cert-code"><i class="fas fa-fingerprint" aria-hidden="true"></i>Code: 9581540</span></div>
+            <h3>Python for Beginners</h3>
+            <p>Completed the Simplilearn SkillUp Python for Beginners course covering core Python syntax, logic building,
+              functions, and structured problem solving.</p>
+            <div class="cert-tags"><span class="cert-tag">Python</span><span class="cert-tag">Programming</span><span
+                class="cert-tag">Development</span></div>
+            <div class="cert-footer">
+              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>14 Dec 2025</span>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm cert-preview-btn"><i class="fas fa-expand" aria-hidden="true"></i>Preview</button>
+                <a href="cert-python.webp" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Open</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card" data-code="Certificate Code: 9082985">
+          <div class="cert-img-wrap">
+            <img src="cert-cloud-computing.webp" alt="Introduction to Cloud Computing certificate" width="1052"
+              height="749" loading="lazy" decoding="async">
+            <div class="cert-overlay" aria-hidden="true"></div>
+            <span class="cert-issuer-badge">Simplilearn SkillUp</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-meta-row"><span class="cert-code"><i class="fas fa-fingerprint" aria-hidden="true"></i>Code: 9082985</span></div>
+            <h3>Introduction to Cloud Computing</h3>
+            <p>Completed the Simplilearn SkillUp Introduction to Cloud Computing course covering cloud fundamentals,
+              virtualization, and deployment architectures.</p>
+            <div class="cert-tags"><span class="cert-tag">Cloud</span><span class="cert-tag">Infrastructure</span><span
+                class="cert-tag">Architecture</span></div>
+            <div class="cert-footer">
+              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>2 Oct 2025</span>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm cert-preview-btn"><i class="fas fa-expand" aria-hidden="true"></i>Preview</button>
+                <a href="cert-cloud-computing.webp" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Open</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card" data-code="Certificate Code: 9580955">
+          <div class="cert-img-wrap">
+            <img src="cert-data-analytics.webp" alt="Introduction to Data Analytics certificate" width="1378"
+              height="978" loading="lazy" decoding="async">
+            <div class="cert-overlay" aria-hidden="true"></div>
+            <span class="cert-issuer-badge">Simplilearn SkillUp</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-meta-row"><span class="cert-code"><i class="fas fa-fingerprint" aria-hidden="true"></i>Code: 9580955</span></div>
+            <h3>Introduction to Data Analytics</h3>
+            <p>Completed the Simplilearn SkillUp Introduction to Data Analytics certification covering analytical
+              workflows, insights generation, and reporting.</p>
+            <div class="cert-tags"><span class="cert-tag">Data</span><span class="cert-tag">Analytics</span><span
+                class="cert-tag">Visualization</span></div>
+            <div class="cert-footer">
+              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>13 Dec 2025</span>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm cert-preview-btn"><i class="fas fa-expand" aria-hidden="true"></i>Preview</button>
+                <a href="cert-data-analytics.webp" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Open</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card" data-code="Certificate Code: 9581561">
+          <div class="cert-img-wrap">
+            <img src="cert-generative-ai.webp" alt="Introduction to Generative AI certificate" width="1378"
+              height="979" loading="lazy" decoding="async">
+            <div class="cert-overlay" aria-hidden="true"></div>
+            <span class="cert-issuer-badge">Google Cloud · Simplilearn SkillUp</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-meta-row"><span class="cert-code"><i class="fas fa-fingerprint" aria-hidden="true"></i>Code: 9581561</span></div>
+            <h3>Introduction to Generative AI</h3>
+            <p>Completed the Google Cloud &amp; Simplilearn SkillUp Introduction to Generative AI course covering LLM
+              fundamentals and modern AI workflows.</p>
+            <div class="cert-tags"><span class="cert-tag">GenAI</span><span class="cert-tag">LLM</span><span
+                class="cert-tag">Google Cloud</span></div>
+            <div class="cert-footer">
+              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>14 Dec 2025</span>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm cert-preview-btn"><i class="fas fa-expand" aria-hidden="true"></i>Preview</button>
+                <a href="cert-generative-ai.webp" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Open</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="cert-card" data-code="Official Portal: verify.onwingspan.com" data-verify-url="https://verify.onwingspan.com">
+          <div class="cert-img-wrap">
+            <img src="cert-dsa-java.webp" alt="Data Structures and Algorithms using Java certificate" width="1377"
+              height="977" loading="lazy" decoding="async">
+            <div class="cert-overlay" aria-hidden="true"></div>
+            <span class="cert-issuer-badge">Infosys Springboard</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-meta-row"><span class="cert-code"><i class="fas fa-shield-halved" aria-hidden="true"></i>Portal: verify.onwingspan.com</span></div>
+            <h3>Data Structures and Algorithms using Java</h3>
+            <p>Completed the Infosys Springboard certification in Data Structures and Algorithms using Java, verified via
+              the official Wingspan QR verification portal.</p>
+            <div class="cert-tags"><span class="cert-tag">Java</span><span class="cert-tag">DSA</span><span
+                class="cert-tag">Infosys Springboard</span></div>
+            <div class="cert-footer">
+              <span class="cert-date"><i class="fas fa-calendar-alt" aria-hidden="true"></i>8 Dec 2024</span>
+              <div class="cert-actions">
+                <button type="button" class="btn btn-outline btn-sm cert-preview-btn"><i class="fas fa-expand" aria-hidden="true"></i>Preview</button>
+                <a href="https://verify.onwingspan.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"><i class="fas fa-shield-halved" aria-hidden="true"></i>Verify</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & CAREER JOURNEY -->
     <section id="journey" class="reveal">
-      <div class="section-tag"><i class="fas fa-road" aria-hidden="true"></i>Progress</div>
-      <h2>My Journey</h2>
-      <div class="divider"></div>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-briefcase" aria-hidden="true"></i>Experience &amp; Journey</div>
+        <h2>Experience &amp; Career Journey</h2>
+        <p class="section-intro">Industry internship experience alongside verified academic milestones and self-directed software and data builds.</p>
+      </div>
+
+      <article class="exp-card" aria-label="Professional experience at Indev Consultancy Pvt. Ltd.">
+        <div class="exp-header">
+          <div class="exp-role-group">
+            <div class="exp-icon" aria-hidden="true"><i class="fas fa-building"></i></div>
+            <div>
+              <div class="exp-kicker">Professional Experience</div>
+              <h3>Full Stack Developer Intern</h3>
+              <p class="exp-company">Indev Consultancy Pvt. Ltd.</p>
+            </div>
+          </div>
+          <div class="exp-meta-badges">
+            <span class="exp-badge exp-badge-type"><i class="fas fa-briefcase" aria-hidden="true"></i>Internship</span>
+            <span class="exp-badge exp-badge-date"><i class="fas fa-calendar-day" aria-hidden="true"></i>Started 16 July 2026</span>
+          </div>
+        </div>
+
+        <p class="exp-summary">
+          Working across full-stack software development, Python workflows, API development, SQL database management, and data engineering-related tasks.
+        </p>
+
+        <div class="exp-columns">
+          <div class="exp-block">
+            <h4><i class="fas fa-list-check" aria-hidden="true"></i>Key Responsibilities</h4>
+            <ul class="exp-list">
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Developing and maintaining web application features across user-facing interfaces and server-side modules.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Working with backend APIs and Python-based software development workflows.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Writing SQL queries and assisting with database integration and relational data management.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Coordinating frontend components with backend logic and structured database operations.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i><span>Debugging, testing, and validating application functionality across development tasks.</span></li>
+            </ul>
+          </div>
+
+          <div class="exp-block">
+            <h4><i class="fas fa-layer-group" aria-hidden="true"></i>Actual Contributions &amp; Focus</h4>
+            <div class="exp-contrib-grid">
+              <div class="exp-contrib-item">
+                <strong>Full Stack &amp; Software Dev</strong>
+                <span>Implementing interactive application features and connecting frontend views to backend workflows.</span>
+              </div>
+              <div class="exp-contrib-item">
+                <strong>Python &amp; API Development</strong>
+                <span>Supporting Python modules, backend endpoints, and structured data exchange between services.</span>
+              </div>
+              <div class="exp-contrib-item">
+                <strong>SQL &amp; Database Management</strong>
+                <span>Querying relational tables, maintaining structured records, and integrating database operations.</span>
+              </div>
+              <div class="exp-contrib-item">
+                <strong>Data Engineering Tasks</strong>
+                <span>Assisting with structured dataset handling, data preparation, and backend data workflows.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-stack" aria-label="Technologies used">
+          <span class="exp-stack-label">Tech Stack</span>
+          <span class="exp-tech-tag">Python</span>
+          <span class="exp-tech-tag">SQL / MySQL</span>
+          <span class="exp-tech-tag">FastAPI</span>
+          <span class="exp-tech-tag">PHP</span>
+          <span class="exp-tech-tag">JavaScript</span>
+          <span class="exp-tech-tag">HTML5 &amp; CSS3</span>
+          <span class="exp-tech-tag">React</span>
+          <span class="exp-tech-tag">Pandas &amp; NumPy</span>
+          <span class="exp-tech-tag">Git &amp; GitHub</span>
+        </div>
+      </article>
+
+      <div class="journey-timeline-head">
+        <h3>Career &amp; Learning Timeline</h3>
+        <span>Verified milestones from CS foundation to industry internship</span>
+      </div>
 
       <div class="timeline">
         <div class="tl-item">
-          <div class="tl-dot"><i class="fas fa-seedling" aria-hidden="true"></i></div>
+          <div class="tl-dot"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
           <article class="tl-content">
-            <div class="tl-date">2022 — Started B.Tech CSE</div>
-            <h3>Beginning of the Journey</h3>
-            <p>Enrolled in Computer Science Engineering. Started learning programming fundamentals — Java, C, and
-              discrete mathematics. Built my first HTML page and fell in love with the web.</p>
+            <div class="tl-meta">
+              <span class="tl-date">2021 – 2023</span>
+              <span class="tl-pill">CS Foundation · 77.31%</span>
+            </div>
+            <h3>Diploma in Computer Science &amp; Engineering</h3>
+            <p>Completed foundational computer science training at Government Polytechnic College, Mawana Khurd, building core programming logic and software basics before advancing into B.Tech.</p>
+          </article>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+          <article class="tl-content">
+            <div class="tl-meta">
+              <span class="tl-date">2023 – 2026</span>
+              <span class="tl-pill">Engineering Degree · 73.57%</span>
+            </div>
+            <h3>B.Tech in Computer Science &amp; Engineering</h3>
+            <p>Pursued undergraduate CSE studies at I.T.S Engineering College, Greater Noida — expanding into Java, Data Structures &amp; Algorithms, DBMS, SQL, web engineering, and machine learning concepts.</p>
           </article>
         </div>
 
         <div class="tl-item">
           <div class="tl-dot"><i class="fas fa-code" aria-hidden="true"></i></div>
           <article class="tl-content">
-            <div class="tl-date">2023 — First Real Projects</div>
-            <h3>Turning Theory Into Practice</h3>
-            <p>Built the Digital Library System in PHP &amp; MySQL — my first complete web application. Started
-              practicing data structures in Java and exploring Python for data work.</p>
+            <div class="tl-meta">
+              <span class="tl-date">2023 – Dec 2025</span>
+              <span class="tl-pill">Projects &amp; Credentials</span>
+            </div>
+            <h3>Technical Projects, Hackathons &amp; Professional Development</h3>
+            <p>Built full-stack, ML, and BI projects including Career Path Recommendation, Digital Library System, and Tableau analytics suites; secured 7th rank in Ideathon (180 teams) and 10th rank in InnoCodeathon 2024 (376 teams); and completed 7 verified certificates across Java DSA, Python, Data Analytics, Power BI, Cloud, and Generative AI.</p>
           </article>
         </div>
 
-        <div class="tl-item">
-          <div class="tl-dot"><i class="fas fa-trophy" aria-hidden="true"></i></div>
+        <div class="tl-item tl-item--featured">
+          <div class="tl-dot"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
           <article class="tl-content">
-            <div class="tl-date">May 2024 — InnoCodeathon</div>
-            <h3>First Hackathon Experience</h3>
-            <p>Participated in InnoCodeathon 2024 at ITS Engineering College, Greater Noida. Collaborated with a team to
-              build under time pressure — a huge leap in practical development and teamwork.</p>
-          </article>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"><i class="fas fa-certificate" aria-hidden="true"></i></div>
-          <article class="tl-content">
-            <div class="tl-date">Dec 2024 – Dec 2025 — Certifications</div>
-            <h3>Expanding Technical Breadth</h3>
-            <p>Earned 6+ certifications across DSA with Java (Infosys), Generative AI (Google Cloud), Cloud Computing,
-              Data Analytics, Power BI, and Python — building verified skills across multiple domains.</p>
-          </article>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"><i class="fas fa-rocket" aria-hidden="true"></i></div>
-          <article class="tl-content">
-            <div class="tl-date">2026 — Next Focus</div>
-            <h3>What I'm Working Toward</h3>
-            <p>Deploying live demos for all projects, building more React-based applications, improving documentation
-              quality, and securing my first internship in web development or data engineering.</p>
+            <div class="tl-meta">
+              <span class="tl-date">16 July 2026</span>
+              <span class="tl-pill tl-pill-accent">Internship</span>
+            </div>
+            <h3>Full Stack Developer Intern — Indev Consultancy Pvt. Ltd.</h3>
+            <p>Started professional industry experience working across full-stack software development, Python, backend APIs, SQL database management, and data engineering-related tasks.</p>
           </article>
         </div>
       </div>
@@ -634,174 +1270,283 @@
 
     <!-- ACHIEVEMENTS -->
     <section id="achievements" class="reveal">
-      <div class="section-tag"><i class="fas fa-star" aria-hidden="true"></i>Wins</div>
-      <h2>Achievements &amp; Highlights</h2>
-      <p class="section-intro">Key milestones, recognitions, and moments that shaped my technical growth.</p>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-star" aria-hidden="true"></i>Highlights</div>
+        <h2>Achievements &amp; Wins</h2>
+        <p class="section-intro">Verified competition rankings, technical credentials, academic consistency, and software builds documented in my portfolio records.</p>
+      </div>
 
       <div class="achieve-grid">
-        <div class="achieve-card">
-          <div class="achieve-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
-          <div>
-            <h3>InnoCodeathon 2024 Participant</h3>
-            <p>Selected to participate in the college-level hackathon at ITS Engineering College. Collaborated under a
-              tight deadline to design and build a working prototype with a team.</p>
+        <article class="achieve-card">
+          <div class="achieve-head">
+            <div class="achieve-icon"><i class="fas fa-medal" aria-hidden="true"></i></div>
+            <span class="achieve-badge">Rank #7 · 180 Teams</span>
           </div>
-        </div>
+          <div>
+            <h3>7th Rank — Ideathon Competition</h3>
+            <p>Secured 7th place among 180 participating teams in Ideathon by presenting a structured technical solution under competitive evaluation.</p>
+          </div>
+        </article>
 
-        <div class="achieve-card">
-          <div class="achieve-icon"><i class="fab fa-python" aria-hidden="true"></i></div>
-          <div>
-            <h3>7 Industry Certifications</h3>
-            <p>Completed certifications from Google Cloud, Infosys Springboard, Microsoft, and Simplilearn across AI,
-              Cloud, DSA, Analytics, and Power BI.</p>
+        <article class="achieve-card">
+          <div class="achieve-head">
+            <div class="achieve-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
+            <span class="achieve-badge">Rank #10 · 376 Teams</span>
           </div>
-        </div>
+          <div>
+            <h3>10th Rank — InnoCodeathon 2024</h3>
+            <p>Awarded 10th position among 376 teams with Team Crazy Engineers at InnoCodeathon 2024 (May 10–11, 2024), organized by the CSE Dept. at ITS Engineering College.</p>
+          </div>
+        </article>
 
-        <div class="achieve-card">
-          <div class="achieve-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-          <div>
-            <h3>Full-Stack Web Application</h3>
-            <p>Independently built a complete Digital Library System with user authentication, database operations, and
-              admin dashboard — entirely self-directed.</p>
+        <article class="achieve-card">
+          <div class="achieve-head">
+            <div class="achieve-icon"><i class="fas fa-certificate" aria-hidden="true"></i></div>
+            <span class="achieve-badge">7 Verified Certificates</span>
           </div>
-        </div>
+          <div>
+            <h3>Technical Certifications Portfolio</h3>
+            <p>Completed verified courses in Java DSA (Infosys Springboard), Generative AI (Google Cloud), Power BI (Microsoft), Python, Cloud Computing, and Data Analytics.</p>
+          </div>
+        </article>
 
-        <div class="achieve-card">
-          <div class="achieve-icon"><i class="fas fa-chart-bar" aria-hidden="true"></i></div>
-          <div>
-            <h3>Data-Driven ML Project</h3>
-            <p>Designed and trained a Career Path Prediction model using real-world features — including data cleaning,
-              feature engineering, model evaluation, and result interpretation.</p>
+        <article class="achieve-card">
+          <div class="achieve-head">
+            <div class="achieve-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+            <span class="achieve-badge">77.31% &amp; 73.57%</span>
           </div>
-        </div>
+          <div>
+            <h3>Consistent CS Academic Record</h3>
+            <p>Graduated with 77.31% in Diploma CSE (Government Polytechnic College, Mawana Khurd) and maintained 73.57% in B.Tech CSE (I.T.S Engineering College).</p>
+          </div>
+        </article>
 
-        <div class="achieve-card">
-          <div class="achieve-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
-          <div>
-            <h3>Portfolio From Scratch</h3>
-            <p>Built this entire portfolio from scratch using vanilla HTML, CSS, and JavaScript — no templates, no
-              frameworks — with dark/light theme, animations, and responsive design.</p>
+        <article class="achieve-card">
+          <div class="achieve-head">
+            <div class="achieve-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
+            <span class="achieve-badge">Internship + 9 Projects</span>
           </div>
-        </div>
+          <div>
+            <h3>Applied Full-Stack, ML &amp; BI Builds</h3>
+            <p>Selected as Full Stack Developer Intern at Indev Consultancy Pvt. Ltd., backed by 9 documented full-stack web, Flask/Scikit-learn ML, and Tableau dashboard projects.</p>
+          </div>
+        </article>
 
-        <div class="achieve-card">
-          <div class="achieve-icon"><i class="fab fa-github" aria-hidden="true"></i></div>
-          <div>
-            <h3>Active GitHub Profile</h3>
-            <p>Consistently contributing to projects on GitHub. All major projects are version-controlled with clear
-              commits and documentation available publicly.</p>
+        <article class="achieve-card">
+          <div class="achieve-head">
+            <div class="achieve-icon"><i class="fas fa-users-gear" aria-hidden="true"></i></div>
+            <span class="achieve-badge">ICAC2N-24 · Leadership</span>
           </div>
-        </div>
+          <div>
+            <h3>Technical Conference &amp; Event Coordination</h3>
+            <p>Served as Student Coordinator for ICAC2N-24 International Conference assisting faculty with technical sessions and schedules, alongside Cultural Fest coordination.</p>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- RESUME -->
     <section id="resume" class="reveal">
-      <div class="section-tag"><i class="fas fa-file-lines" aria-hidden="true"></i>Resume</div>
-      <h2>My Resume</h2>
-      <p class="section-intro">A concise overview of my education, skills, projects, and contact details — ready for
-        internship screening.</p>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-file-lines" aria-hidden="true"></i>Resume</div>
+        <h2>Curriculum Vitae</h2>
+        <p class="section-intro">Verified internship experience, Computer Science credentials, technical stack, and downloadable PDF resume ready for technical screening.</p>
+      </div>
 
       <div class="resume-block">
         <div class="resume-top">
-          <div>
+          <div class="resume-top-info">
             <h3>Divyansh Maurya</h3>
-            <p>Use this resume for internship opportunities, project collaborations, and technical role screening.
-              Updated May 2026.</p>
+            <p class="resume-role-line">Full Stack Developer Intern · B.Tech Computer Science &amp; Engineering</p>
+            <p>Verified portfolio profile with downloadable 1-page PDF (<code>divyansh_12.pdf</code>) for internship, software development, and data engineering screening.</p>
             <div class="resume-chips">
-              <span class="resume-chip"><i class="fas fa-graduation-cap"></i>Computer Science</span>
-              <span class="resume-chip"><i class="fas fa-code"></i>Web Development</span>
-              <span class="resume-chip"><i class="fas fa-chart-line"></i>Data Projects</span>
-              <span class="resume-chip"><i class="fas fa-briefcase"></i>Internship Ready</span>
+              <span class="resume-chip"><i class="fas fa-graduation-cap" aria-hidden="true"></i>B.Tech CSE · 73.57%</span>
+              <span class="resume-chip"><i class="fas fa-laptop-code" aria-hidden="true"></i>Diploma CSE · 77.31%</span>
+              <span class="resume-chip"><i class="fas fa-briefcase" aria-hidden="true"></i>Indev Consultancy Intern</span>
+              <span class="resume-chip"><i class="fas fa-layer-group" aria-hidden="true"></i>9 Projects · 7 Certs</span>
             </div>
           </div>
           <div class="resume-actions">
-            <!--
-              IMPORTANT: Replace "resume.pdf" with your actual resume filename.
-              Place the PDF in the same folder as this HTML file.
-            -->
-            <a href="divyansh_12.pdf" class="btn btn-primary" target="_blank" rel="noreferrer"><i
-                class="fas fa-eye"></i>View PDF</a>
-            <a href="divyansh_12.pdf" class="btn btn-outline" download="Divyansh_Maurya_Resume.pdf"><i
-                class="fas fa-download"></i>Download</a>
+            <a href="divyansh_12.pdf" class="btn btn-primary" download="Divyansh_Maurya_Resume.pdf"><i
+                class="fas fa-download" aria-hidden="true"></i>Download Resume</a>
+            <a href="divyansh_12.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer"><i
+                class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>View Resume</a>
           </div>
         </div>
 
-        <div class="resume-preview">
-          <!--
-            The iframe below will show your resume PDF inline.
-            It uses "resume.pdf" — make sure that file is in the same folder.
-            If it doesn't load (some browsers block local PDFs),
-            visitors can still use the View PDF / Download buttons above.
-          -->
-          <iframe src="divyansh_12.pdf" title="Divyansh Maurya Resume PDF" aria-label="Resume PDF preview">
-            <div class="resume-fallback">
-              <i class="fas fa-file-pdf" aria-hidden="true"></i>
-              <p>Your browser could not display the PDF preview. Use the buttons above to view or download the resume.
-              </p>
-              <a href="divyansh_12.pdf" class="btn btn-primary" target="_blank" rel="noreferrer"><i
-                  class="fas fa-eye"></i>Open Resume</a>
+        <div class="resume-workspace">
+          <aside class="resume-summary-pane" aria-label="Verified curriculum vitae summary">
+            <div class="resume-pane-header">
+              <span class="resume-pane-title"><i class="fas fa-id-card-clip" aria-hidden="true"></i>Verified CV Summary</span>
+              <span class="resume-pane-badge">Synced 2026</span>
             </div>
-          </iframe>
+
+            <div class="resume-summary-list">
+              <div class="resume-summary-item">
+                <div class="resume-summary-kicker"><i class="fas fa-briefcase" aria-hidden="true"></i>Experience</div>
+                <p><strong>Full Stack Developer Intern</strong> — Indev Consultancy Pvt. Ltd. <span class="resume-meta-muted">(Started 16 July 2026)</span></p>
+                <p class="resume-summary-detail">Full-stack web development, Python modules, REST APIs, SQL database management, and data engineering tasks.</p>
+              </div>
+
+              <div class="resume-summary-item">
+                <div class="resume-summary-kicker"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Education</div>
+                <p><strong>B.Tech in CSE</strong> · I.T.S Engineering College, Greater Noida <span class="resume-meta-muted">(2023–2026 · 73.57%)</span></p>
+                <p><strong>Diploma in CSE</strong> · Govt. Polytechnic College, Mawana Khurd <span class="resume-meta-muted">(2021–2023 · 77.31%)</span></p>
+              </div>
+
+              <div class="resume-summary-item">
+                <div class="resume-summary-kicker"><i class="fas fa-code" aria-hidden="true"></i>Core Technical Stack</div>
+                <div class="resume-mini-tags">
+                  <span>Python</span><span>Java</span><span>PHP</span><span>JavaScript</span><span>React.js</span><span>TypeScript</span>
+                  <span>FastAPI</span><span>Django</span><span>MySQL</span><span>PostgreSQL</span><span>Pandas</span><span>Tableau</span><span>Power BI</span><span>Scikit-learn</span><span>Git</span>
+                </div>
+              </div>
+
+              <div class="resume-summary-item">
+                <div class="resume-summary-kicker"><i class="fas fa-folder-open" aria-hidden="true"></i>Selected Projects</div>
+                <p class="resume-summary-detail">Wodhara Publications, Jhpiego Telecommunication, Verdora Zen, Career Path Recommendation System, Digital Library System, plus Titanic, Diabetes, EV &amp; Student Performance analytics dashboards.</p>
+                <a href="#projects" class="resume-inline-link">Explore all 9 projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+              </div>
+
+              <div class="resume-summary-item">
+                <div class="resume-summary-kicker"><i class="fas fa-award" aria-hidden="true"></i>Achievements &amp; Credentials</div>
+                <p class="resume-summary-detail">7th Rank Ideathon (180 teams), 10th Rank InnoCodeathon 2024 (376 teams), ICAC2N-24 Student Coordinator, and 7 verified certificates (Infosys Java DSA, Google Cloud GenAI, Microsoft Power BI, Python, Cloud, Data Analytics).</p>
+              </div>
+            </div>
+
+            <div class="resume-summary-note">
+              <i class="fas fa-circle-info" aria-hidden="true"></i>
+              <span>The embedded 1-page PDF (<code>divyansh_12.pdf</code>) predates the Indev Consultancy internship; this panel stays synced with current portfolio records.</span>
+            </div>
+          </aside>
+
+          <div class="resume-viewer-pane">
+            <div class="resume-viewer-bar">
+              <div class="resume-viewer-title">
+                <div class="resume-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="resume-file-name">divyansh_12.pdf</span>
+              </div>
+              <div class="resume-viewer-controls">
+                <span class="resume-pdf-status" id="resumePdfStatus" aria-live="polite">1 Page · PDF Preview</span>
+                <button type="button" class="resume-view-toggle" id="resumeFallbackToggle" aria-pressed="false" aria-controls="resumePreviewArea">
+                  <i class="fas fa-circle-question" aria-hidden="true"></i><span>Preview Help</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="resume-preview" id="resumePreviewArea">
+              <iframe id="resumePdfFrame" src="divyansh_12.pdf#view=FitH" title="Divyansh Maurya Resume PDF (divyansh_12.pdf)"
+                aria-label="Embedded PDF preview of Divyansh Maurya resume" loading="lazy"></iframe>
+              <div class="resume-fallback" id="resumeFallback" role="region" aria-label="Resume PDF fallback options">
+                <div class="resume-fallback-icon" aria-hidden="true"><i class="fas fa-file-pdf"></i></div>
+                <h4>Resume PDF Options (divyansh_12.pdf)</h4>
+                <p id="resumeFallbackMsg"
+                  data-default-msg="Inline PDF previews may be limited on mobile or restricted browsers. Open the resume in a new browser tab or download the PDF directly below.">
+                  Inline PDF previews may be limited on mobile or restricted browsers. Open the resume in a new browser tab or download the PDF directly below.</p>
+                <div class="resume-fallback-actions">
+                  <a href="divyansh_12.pdf" class="btn btn-primary" download="Divyansh_Maurya_Resume.pdf"><i
+                      class="fas fa-download" aria-hidden="true"></i>Download Resume</a>
+                  <a href="divyansh_12.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer"><i
+                      class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>View Resume</a>
+                  <button type="button" class="btn btn-ghost" id="resumeRestoreFrame" hidden><i
+                      class="fas fa-rotate-left" aria-hidden="true"></i>Back to Inline Preview</button>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="reveal">
-      <div class="section-tag"><i class="fas fa-envelope" aria-hidden="true"></i>Get In Touch</div>
-      <h2>Let's Build Something Useful</h2>
-      <div class="divider"></div>
+      <div class="section-head">
+        <div class="section-tag"><i class="fas fa-envelope" aria-hidden="true"></i>Get In Touch</div>
+        <h2>Let's Build Something Useful</h2>
+        <p class="section-intro">Available for internships, freelance web development, and collaborative software or data projects.</p>
+      </div>
 
       <div class="contact-grid">
         <div class="contact-left">
-          <p>Have an opportunity, collaboration, or project idea? I'm available for internships, freelance web
-            development, and learning-focused technical projects. I reply within 24 hours.</p>
+          <p>Have an opportunity, collaboration, or project idea? Reach out directly or send a message using the form. I typically reply within 24 hours.</p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-info-main">
+                <div class="contact-info-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                <div>
+                  <small>Email</small>
+                  <a href="mailto:divyanshm989@gmail.com">divyanshm989@gmail.com</a>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" id="copyEmailBtn" data-email="divyanshm989@gmail.com"
+                aria-label="Copy email address">Copy</button>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-main">
+                <div class="contact-info-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                <div>
+                  <small>Phone</small>
+                  <a href="tel:+917992159410">+91 79921 59410</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-main">
+                <div class="contact-info-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+                <div>
+                  <small>Location</small>
+                  <span>India · Open to Remote &amp; On-site</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="contact-btns">
-            <a href="mailto:divyanshm989@gmail.com" class="btn btn-primary"><i class="fas fa-envelope"></i>Email Me</a>
-            <a href="divyansh_12.pdf" class="btn btn-outline" download="divyansh_12 (5).pdf"><i
-                class="fas fa-file-arrow-down"></i>Resume</a>
-            <a href="tel:+917992159410" class="btn btn-outline"><i class="fas fa-phone"></i>Call Me</a>
+            <a href="mailto:divyanshm989@gmail.com" class="btn btn-primary"><i class="fas fa-envelope"
+                aria-hidden="true"></i>Email Me</a>
+            <a href="divyansh_12.pdf" class="btn btn-outline" download="Divyansh_Maurya_Resume.pdf"
+              aria-label="Download Resume PDF"><i class="fas fa-file-arrow-down" aria-hidden="true"></i>Resume</a>
             <a href="https://github.com/divyanshm-10" class="icon-link" aria-label="GitHub profile" target="_blank"
-              rel="noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
+              rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
             <a href="https://www.linkedin.com/in/divyansh--maurya/" class="icon-link" aria-label="LinkedIn profile"
-              target="_blank" rel="noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+              target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
           </div>
         </div>
 
-        <!--
-          CONTACT FORM — using Formspree for real form submission.
-          Steps to activate:
-          1. Go to https://formspree.io and create a free account
-          2. Create a new form — you'll get an endpoint like https://formspree.io/f/xxxxxyyy
-          3. Replace "https://formspree.io/f/YOUR_FORM_ID" below with your actual endpoint
-          That's it! Formspree sends submissions straight to divyanshm989@gmail.com.
-        -->
-        <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <form class="contact-form" id="contactForm" action="api/contact.php" method="POST" novalidate
+          aria-describedby="formStatus">
+          <div class="form-hp" aria-hidden="true">
+            <label for="contactWebsite">Leave this field empty</label>
+            <input id="contactWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
           <div class="form-row">
             <div class="form-field">
               <label for="contactName">Name</label>
-              <input id="contactName" name="name" type="text" placeholder="Your name" required autocomplete="name">
+              <input id="contactName" name="name" type="text" placeholder="Your name" required maxlength="100"
+                autocomplete="name">
             </div>
             <div class="form-field">
               <label for="contactEmail">Email</label>
-              <input id="contactEmail" name="email" type="email" placeholder="you@example.com" required
+              <input id="contactEmail" name="email" type="email" placeholder="you@example.com" required maxlength="150"
                 autocomplete="email">
             </div>
           </div>
           <div class="form-field">
             <label for="contactSubject">Subject</label>
             <input id="contactSubject" name="subject" type="text" placeholder="Internship, project, or collaboration"
-              required>
+              required maxlength="200">
           </div>
           <div class="form-field">
             <label for="contactMsg">Message</label>
             <textarea id="contactMsg" name="message" placeholder="Tell me about your opportunity or idea…"
-              required></textarea>
+              required maxlength="4000"></textarea>
           </div>
-          <button class="btn btn-primary" type="submit" id="formSubmitBtn"><i class="fas fa-paper-plane"></i>Send
-            Message</button>
-          <div class="form-status" id="formStatus" aria-live="polite"></div>
+          <button class="btn btn-primary" type="submit" id="formSubmitBtn"><i class="fas fa-paper-plane"
+              aria-hidden="true"></i>Send Message</button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite" aria-atomic="true"></div>
         </form>
       </div>
     </section>
@@ -828,8 +1573,9 @@
             <a href="#about">About</a>
             <a href="#education">Education</a>
             <a href="#skills">Skills</a>
-            <a href="#certificates">Certificates</a>
             <a href="#projects">Projects</a>
+            <a href="#github">GitHub</a>
+            <a href="#certificates">Certificates</a>
             <a href="#journey">Journey</a>
             <a href="#achievements">Wins</a>
             <a href="#resume">Resume</a>
@@ -840,18 +1586,18 @@
             <a href="mailto:divyanshm989@gmail.com" class="icon-link" aria-label="Email Divyansh"><i
                 class="fas fa-envelope" aria-hidden="true"></i></a>
             <a href="https://github.com/divyanshm-10" class="icon-link" aria-label="GitHub" target="_blank"
-              rel="noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
+              rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
             <a href="https://www.linkedin.com/in/divyansh--maurya/" class="icon-link" aria-label="LinkedIn"
-              target="_blank" rel="noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+              target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
           </div>
 
-          <a href="mailto:divyanshm989@gmail.com" class="footer-cta"><i class="fas fa-paper-plane"
+          <a href="mailto:divyanshm989@gmail.com" class="btn btn-primary btn-sm"><i class="fas fa-paper-plane"
               aria-hidden="true"></i>Start a Conversation</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
+        <div class="footer-meta">
           <span>&copy; 2026 Divyansh Maurya. All rights reserved.</span>
           <span><i class="fas fa-location-dot" aria-hidden="true"></i> India</span>
         </div>
@@ -863,25 +1609,96 @@
   <!-- PROJECT MODAL -->
   <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true"
     aria-labelledby="modalTitle">
-    <div class="modal-box">
+    <div class="modal-box modal-box--case">
       <button class="modal-close-btn" id="modalClose" type="button" aria-label="Close project details">
         <i class="fas fa-xmark" aria-hidden="true"></i>
       </button>
-      <div class="modal-header-icon" id="modalIcon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
-      <h3 id="modalTitle">Project Details</h3>
-      <p id="modalDesc"></p>
-      <ul class="modal-list" id="modalList"></ul>
-      <div class="proj-tags" id="modalTags" style="margin-bottom:0"></div>
-      <div class="modal-actions">
+      <div class="modal-case-header">
+        <div class="modal-header-icon" id="modalIcon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+        <div>
+          <div class="modal-case-meta" id="modalMeta"></div>
+          <h3 id="modalTitle">Project Details</h3>
+        </div>
+      </div>
+
+      <div class="modal-media" id="modalMedia"></div>
+
+      <div class="modal-case-grid" id="modalCaseStudy">
+        <div class="modal-case-block modal-case-full">
+          <h4><i class="fas fa-compass" aria-hidden="true"></i>1. Project Overview</h4>
+          <p id="modalOverview"></p>
+        </div>
+        <div class="modal-case-block">
+          <h4><i class="fas fa-triangle-exclamation" aria-hidden="true"></i>2. Problem Statement</h4>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="modal-case-block">
+          <h4><i class="fas fa-bullseye" aria-hidden="true"></i>3. Project Objectives</h4>
+          <p id="modalObjectives"></p>
+        </div>
+        <div class="modal-case-block modal-case-full">
+          <h4><i class="fas fa-sitemap" aria-hidden="true"></i>4. Technical Architecture</h4>
+          <p id="modalArchitecture"></p>
+        </div>
+        <div class="modal-case-block modal-case-full">
+          <h4><i class="fas fa-microchip" aria-hidden="true"></i>5. Technologies Used</h4>
+          <div class="proj-tags" id="modalTags"></div>
+        </div>
+        <div class="modal-case-block modal-case-full">
+          <h4><i class="fas fa-list-check" aria-hidden="true"></i>6. Key Features</h4>
+          <ul class="modal-list" id="modalList"></ul>
+        </div>
+        <div class="modal-case-block">
+          <h4><i class="fas fa-user-gear" aria-hidden="true"></i>7. My Contribution</h4>
+          <p id="modalContribution"></p>
+        </div>
+        <div class="modal-case-block">
+          <h4><i class="fas fa-wrench" aria-hidden="true"></i>8. Challenges &amp; Solutions</h4>
+          <p id="modalChallenges"></p>
+        </div>
+      </div>
+
+      <div class="modal-actions" id="modalActions">
         <a href="https://github.com/divyanshm-10" class="btn btn-primary" id="modalGithub" target="_blank"
-          rel="noreferrer"><i class="fab fa-github"></i>View on GitHub</a>
-        <button class="btn btn-outline" type="button" id="modalBack"><i class="fas fa-arrow-left"></i>Back</button>
+          rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub Repository</a>
+        <a href="#" class="btn btn-outline" id="modalDemo" target="_blank" rel="noopener noreferrer"><i
+            class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Demonstration</a>
+        <span class="proj-status-chip" id="modalStatusNote"></span>
+        <button class="btn btn-outline" type="button" id="modalBack"><i class="fas fa-arrow-left"
+            aria-hidden="true"></i>Back</button>
       </div>
     </div>
   </div>
+
+  <!-- CERTIFICATE LIGHTBOX MODAL -->
+  <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="certModalTitle">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="certModalClose" type="button" aria-label="Close certificate preview">
+        <i class="fas fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="cert-modal-meta" id="certModalMeta"></div>
+      <h3 id="certModalTitle">Certificate</h3>
+      <p id="certModalDesc"></p>
+      <div class="cert-modal-extra">
+        <span class="cert-code" id="certModalCode"></span>
+      </div>
+      <div class="cert-modal-img-wrap">
+        <img id="certModalImg" src="" alt="Certificate preview">
+      </div>
+      <div class="modal-actions">
+        <a href="#" class="btn btn-primary" id="certModalLink" target="_blank" rel="noopener noreferrer"><i
+            class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>Open Full Image</a>
+        <a href="#" class="btn btn-outline" id="certModalVerify" target="_blank" rel="noopener noreferrer"><i
+            class="fas fa-shield-halved" aria-hidden="true"></i>Verify Credential</a>
+        <button class="btn btn-outline" type="button" id="certModalBack"><i class="fas fa-arrow-left"
+            aria-hidden="true"></i>Close</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Link to JavaScript -->
-  <script src="script.js"></script>
-  </body>
-  
-  </html>
-  
+  <script src="script.js" defer></script>
+</body>
+
+</html>
